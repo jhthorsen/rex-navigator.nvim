@@ -85,7 +85,7 @@ function M.setup(opts)
   end
 
   for key, direction in pairs(directions) do
-    vim.keymap.set('n', '<C-' .. key .. '>', function()
+    vim.keymap.set({'n', 't'}, '<C-' .. key .. '>', function()
       M.navigate(key)
     end, { desc = 'Move to the split or Rex pane ' .. direction })
   end
